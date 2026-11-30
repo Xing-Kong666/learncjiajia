@@ -5,7 +5,7 @@ using namespace std;
 //empty()判空，true为空，false为不空
 //capacity();容量大小
 //size();元素个数
-//resize(n);改变容量，更长则多余填充0，短了则删除多余的元素
+//resize(n);改变size大小，更长则多余填充0，短了则删除多余的元素
 //resize(n, elem);更长则多余填充elem
 void printzt(vector<int>& v) {
 	for (vector<int>::iterator it = v.begin(); it != v.end(); it++) {
@@ -25,8 +25,10 @@ void test03() {
 	cout << "v1.size() = " << v1.size() << endl;
 	cout << "v1.capacity() = " << v1.capacity() << endl;
 
-	v1.resize(23);
+	v1.resize(5);
 	printzt(v1);
+	cout << "v1.size() = " << v1.size() << endl;
+	cout << "v1.capacity() = " << v1.capacity() << endl;
 	v1.resize(30, 90);
 	printzt(v1);
 }

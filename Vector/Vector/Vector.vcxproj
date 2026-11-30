@@ -128,6 +128,8 @@
     <ClCompile Include="03 vector的容量和大小.cpp" />
     <ClCompile Include="04 vector的插入删除.cpp" />
     <ClCompile Include="05 vector的元素存取.cpp" />
+    <ClCompile Include="06 vector的容器交换.cpp" />
+    <ClCompile Include="07 vector容器的空间预留.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
