@@ -45,7 +45,7 @@ void test04() {
 
 }
 
-int main() {
+int main04() {
 	test04();
 	system("pause");
 	return 0;

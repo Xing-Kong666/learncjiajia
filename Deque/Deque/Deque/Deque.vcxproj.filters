@@ -27,5 +27,11 @@
     <ClCompile Include="04 deque的插入删除.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="05 deque的数据存取.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="06 deque的排序函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
