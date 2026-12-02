@@ -28,7 +28,7 @@ void test02() {
 	printzt(d4);
 
 }
-int main() {
+int main02() {
 	test02();
 	system("pause");
 	return 0;

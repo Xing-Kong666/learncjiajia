@@ -21,5 +21,11 @@
     <ClCompile Include="02 deque的赋值函数.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="03 deque的大小.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="04 deque的插入删除.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
