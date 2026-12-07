@@ -18,5 +18,8 @@
     <ClCompile Include="01 list的构造.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="02 list的赋值和交换.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
