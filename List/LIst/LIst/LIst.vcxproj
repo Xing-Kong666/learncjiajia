@@ -125,6 +125,9 @@
   <ItemGroup>
     <ClCompile Include="01 list的构造.cpp" />
     <ClCompile Include="02 list的赋值和交换.cpp" />
+    <ClCompile Include="03 list的大小操作.cpp" />
+    <ClCompile Include="04 list的插入删除.cpp" />
+    <ClCompile Include="05 list的数据存取.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -49,7 +49,7 @@ void test02() {
 	cout << "l5 = ";
 	printztw(l5);
 }
-int main() {
+int main02() {
 	test02();
 	system("pause");
 	return 0;
