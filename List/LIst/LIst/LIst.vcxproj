@@ -129,6 +129,7 @@
     <ClCompile Include="04 list的插入删除.cpp" />
     <ClCompile Include="05 list的数据存取.cpp" />
     <ClCompile Include="06 list的反转和排序.cpp" />
+    <ClCompile Include="07 list排序实例.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

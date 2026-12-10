@@ -33,5 +33,8 @@
     <ClCompile Include="06 list的反转和排序.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="07 list排序实例.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
