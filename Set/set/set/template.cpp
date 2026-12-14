@@ -12,6 +12,7 @@ void testxx() {
 
 }
 int mainxx() {
+	testxx();
 	system("pause");
 	return 0;
 }
