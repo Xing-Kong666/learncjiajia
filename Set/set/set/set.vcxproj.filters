@@ -36,5 +36,8 @@
     <ClCompile Include="06 pair队组的创建.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="07 set内置数据类型排序规则.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

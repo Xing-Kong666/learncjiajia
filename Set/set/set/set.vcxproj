@@ -129,6 +129,7 @@
     <ClCompile Include="04 set的查找和统计.cpp" />
     <ClCompile Include="05 set和multiset的区别.cpp" />
     <ClCompile Include="06 pair队组的创建.cpp" />
+    <ClCompile Include="07 set内置数据类型排序规则.cpp" />
     <ClCompile Include="template.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
