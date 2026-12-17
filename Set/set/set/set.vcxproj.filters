@@ -39,5 +39,8 @@
     <ClCompile Include="07 set内置数据类型排序规则.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="08 set自定义数据类型排序.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

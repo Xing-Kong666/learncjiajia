@@ -130,6 +130,7 @@
     <ClCompile Include="05 set和multiset的区别.cpp" />
     <ClCompile Include="06 pair队组的创建.cpp" />
     <ClCompile Include="07 set内置数据类型排序规则.cpp" />
+    <ClCompile Include="08 set自定义数据类型排序.cpp" />
     <ClCompile Include="template.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
