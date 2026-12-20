@@ -25,7 +25,7 @@ void test05() {
 	printzfiv(m1);
 	
 }
-int main() {
+int main05() {
 	test05();
 	system("pause");
 	return 0;

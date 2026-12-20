@@ -129,6 +129,7 @@
     <ClCompile Include="04 map的查找和计数.cpp" />
     <ClCompile Include="05 map的排序.cpp" />
     <ClCompile Include="06 map的自定义数据类型排序.cpp" />
+    <ClCompile Include="07 stl案例-员工.cpp" />
     <ClCompile Include="template.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
