@@ -124,6 +124,8 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="01 函数对象的概念和基本使用.cpp" />
+    <ClCompile Include="02 一元谓词.cpp" />
+    <ClCompile Include="03 二元谓词.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
