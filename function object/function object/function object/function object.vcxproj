@@ -126,6 +126,9 @@
     <ClCompile Include="01 函数对象的概念和基本使用.cpp" />
     <ClCompile Include="02 一元谓词.cpp" />
     <ClCompile Include="03 二元谓词.cpp" />
+    <ClCompile Include="04 算数仿函数.cpp" />
+    <ClCompile Include="05 关系仿函数.cpp" />
+    <ClCompile Include="06 逻辑仿函数.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
